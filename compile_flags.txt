@@ -1,0 +1,2 @@
+-I/Users/ola1911/csfml2/include
+-Iinclude
