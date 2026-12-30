@@ -17,7 +17,7 @@
     #include<SFML/System.h>
     #define ERR_STATUS 84
     #define EXIT_CODE 0
-    #define ARG_ERR "bad arguments: 0 given but 84 is required\nretry with -h"
+    #define ARG_ERR "bad arguments: 0 given but 84 is required\nretry with -h\n"
 void usage(void);
 int radar(const char *path);
 typedef struct point {

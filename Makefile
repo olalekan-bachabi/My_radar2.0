@@ -24,7 +24,9 @@ LIB	=	-L./ -lmy -lmyfprintf
 
 CSFML	=	$(HOME)/csfml2
 
-CPPFLAGS	+=	-I$(CSFML)/include
+CPPFLAGS	+=	-isystem $(CSFML)/include
+
+LIB	+=	-Wl,-rpath,$(CSFML)/lib
 
 LIB	+=	-L$(CSFML)/lib -lcsfml-graphics -lcsfml-window \
 			-lcsfml-system -lcsfml-audio

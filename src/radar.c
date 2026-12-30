@@ -24,5 +24,10 @@ USER INTERACTIONS\n\
 
 int radar(const char *path)
 {
+    datas_A_t *list = NULL;
+    datas_T_t *list2 = NULL;
+
+    if (parsing(path, &list, &list2) == ERR_STATUS)
+        return ERR_STATUS;
     return EXIT_CODE;
 }
